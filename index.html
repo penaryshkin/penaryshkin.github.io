@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petr Naryshkin</title>
+  <meta name="description" content="Petr Naryshkin, mathematician at the Institute for Advanced Study in Princeton. Mathematics research and publications. Joining the Mathematical AI Safety Institute in January 2027.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" href="/assets/fonts/display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/body.ttf" as="font" type="font/ttf" crossorigin>
+  <script>
+    try { if(localStorage.getItem('pn-theme')==='dark') document.documentElement.dataset.theme='dark' } catch {}
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body class="home" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header frame">
+    <a class="brand" href="/" aria-label="Petr Naryshkin, home"><span>Petr Naryshkin</span></a>
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="nav-item" href="/" aria-current="page">Home</a>
+      <a class="nav-item" href="/math-research/">Math Research</a>
+      <a class="nav-item" href="mailto:penaryshkin&#64;ias&#46;edu" data-contact>Contact</a>
+      <div class="theme-wrap js-only">
+        <button type="button" class="icon-button" id="theme" aria-label="Switch to dark mode"><span class="icon i-moon" aria-hidden="true"></span><span class="icon i-sun" aria-hidden="true"></span></button>
+      </div>
+    </nav>
+  </header>
+  <main class="home-main frame" id="main">
+    <div class="introduction">
+      <h1 class="sr-only">Petr Naryshkin</h1>
+      <p>I am a mathematician currently at the <a class="ink-link" href="https://www.ias.edu/math">Institute for Advanced Study</a> in Princeton. My mathematical research focuses on infinite groups and their actions.</p>
+      <p>In January 2027, I will join the <a class="ink-link" href="https://maisi.org/">Mathematical AI Safety Institute (MAISI)</a> in the Bay Area.</p>
+    </div>
+  </main>
+  <footer class="site-footer frame" id="contact">
+    <div class="email-line" id="contact-info">
+      <a href="mailto:penaryshkin&#64;ias&#46;edu"><span class="icon i-mail" aria-hidden="true"></span>penaryshkin&#64;ias&#46;edu</a>
+      <button type="button" class="copy-small icon-button js-only" data-copy aria-label="Copy email address" title="Copy email address"><span class="icon i-copy" aria-hidden="true"></span><span class="icon i-check" aria-hidden="true"></span></button>
+      <span class="copy-feedback" role="status"></span>
+    </div>
+    <small>© <span data-year>2026</span> Petr Naryshkin</small>
+  </footer>
+  <dialog id="contact-dialog" aria-labelledby="contact-heading">
+    <div class="contact-inner">
+      <button type="button" class="icon-button dialog-close" aria-label="Close contact details" autofocus><span class="icon i-close" aria-hidden="true"></span></button>
+      <h2 id="contact-heading">Contact</h2>
+      <p><a href="mailto:penaryshkin&#64;ias&#46;edu" class="address">penaryshkin&#64;ias&#46;edu</a></p>
+      <div class="actions">
+        <a class="button solid" href="mailto:penaryshkin&#64;ias&#46;edu"><span class="icon i-mail" aria-hidden="true"></span>Send email</a>
+        <button type="button" class="button outline" data-copy><span class="icon i-copy" aria-hidden="true"></span><span class="icon i-check" aria-hidden="true"></span><span>Copy address</span></button>
+      </div>
+      <span class="dialog-feedback" role="status"></span>
+    </div>
+  </dialog>
+</body>
+</html>
